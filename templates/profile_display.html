@@ -1,0 +1,22 @@
+{% extends 'base.html' %}
+
+{% block title %}
+<title>profile_display</title>
+{% endblock %}
+
+{% block body_block %}
+<center>
+    <h1>Displaying the information of Logged in user</h1>
+
+
+
+    <h1>username of the user is {{UO.username}}</h1>
+    <h1>Email of the user is {{UO.Email}}</h1>
+    <h1>Address of the user is {{Po.address}}</h1>
+    <h1>Profile_pic of the user is {{PO.profile_pic.url}}</h1>
+    <img src=" {{PO.profile_pic.url}}" alt="No image u made a mistake ">
+
+    
+</center>
+
+{% endblock %}
